@@ -1,7 +1,7 @@
 # NAME: RuBlocked
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: Popular blocked Russian domains (antifilter-community + re:filter)
-# RULES: 72867
+# RULES: 72945
 # SOURCE: https://raw.githubusercontent.com/runetfreedom/russia-blocked-geosite/release/ru-blocked.txt
 
 name = RuBlocked
@@ -1958,6 +1958,7 @@ name = RuBlocked
 2, 7thschool.online
 2, 7thschool.ru
 2, 7torr.com
+2, 7tv.app
 2, 7ucheba-dpo.ru
 2, 7v.animerem.org
 2, 7vpn.com
@@ -2574,6 +2575,7 @@ name = RuBlocked
 2, adaptometriya.ru
 2, adaytorememberca.com
 2, adb.lodr.buzz
+2, adblockplus.org
 2, adblockstreamtape.site
 2, adbturizm.com
 2, adcats.ru
@@ -3683,6 +3685,7 @@ name = RuBlocked
 2, alpha-wave.pro
 2, alpha24pro.com
 2, alphaassethodl.com
+2, alphacoders.com
 2, alphadewatering.com
 2, alphadexchain.com
 2, alphaexedge.com
@@ -4429,6 +4432,7 @@ name = RuBlocked
 2, animespirit.ru
 2, animespirit.tv
 2, animestars.lol
+2, animestars.org
 2, animestars.site
 2, animestarzz.ru
 2, animetaboo.xyz
@@ -4524,6 +4528,7 @@ name = RuBlocked
 2, anshlag-pnz.ru
 2, anstroi.ru
 2, ansya.ru
+2, ansys.com
 2, ant-edu.ru
 2, ant-world.ru
 2, antago.at.ua
@@ -4753,6 +4758,7 @@ name = RuBlocked
 2, apostilium.com
 2, apostrophe.com.ua
 2, apostrophe.ua
+2, app.amplitude.com
 2, app.argos.marketing
 2, app.argosclub.net
 2, app.atntvv.cc
@@ -5034,6 +5040,7 @@ name = RuBlocked
 2, arktur-vending.ru
 2, arlinks.co
 2, arm-komposit.ru
+2, arm.com
 2, armada-doors.ru
 2, armamentresearch.com
 2, armaprom-nsk.ru
@@ -7561,6 +7568,7 @@ name = RuBlocked
 2, bestbim.pro
 2, bestboyxxx.cc
 2, bestcard.sbs
+2, bestchange.ru
 2, bestcitations.ru
 2, bestclown.online
 2, bestclown.ru
@@ -9621,6 +9629,10 @@ name = RuBlocked
 2, bt.ashoo.site
 2, bt.indapills.org
 2, bt.indatab.org
+2, bt.t-ru.org
+2, bt2.t-ru.org
+2, bt3.t-ru.org
+2, bt4.t-ru.org
 2, bt4g.com
 2, bt4g.org
 2, bt4gprx.com
@@ -10634,9 +10646,9 @@ name = RuBlocked
 2, cdn.24.co.za
 2, cdn.betterttv.net
 2, cdn.bombahentai.com
-2, cdn.fbsbx.com
 2, cdn.fundraiseup.com
 2, cdn.imagedeliveries.com
+2, cdn.jsdelivr.net
 2, cdn.laola1.live
 2, cdn.ponybooru.org
 2, cdn.prncomix.com
@@ -10645,6 +10657,7 @@ name = RuBlocked
 2, cdn1.18pfun.com
 2, cdn1.cdnme.se
 2, cdn2.cdnme.se
+2, cdn2site.com
 2, cdn3.cdnme.se
 2, cdninstagram.com
 2, cdnpdf.com
@@ -11865,6 +11878,7 @@ name = RuBlocked
 2, code3technology.com
 2, code92.army
 2, codeineonlinestore.com
+2, codeium.com
 2, codeluxproperties.com
 2, coderbooks.ru
 2, coderbooks.xyz
@@ -12220,6 +12234,7 @@ name = RuBlocked
 2, cooltisyntrixprosoft.com
 2, cooltisyntrixsolution.com
 2, coolvpnpro.info
+2, coomer.su
 2, coperatefinance.com
 2, copilot.microsoft.com
 2, copivest.com
@@ -13268,6 +13283,7 @@ name = RuBlocked
 2, dasunevan.online
 2, dasxboot.com
 2, data-analyzer.ru
+2, data-cdn.mbamupdates.com
 2, data-contest.ru
 2, data-market.asia
 2, data-vyhoda.ru
@@ -13454,6 +13470,7 @@ name = RuBlocked
 2, deb.kicksecure.com
 2, deb.nodesource.com
 2, debaty.sumy.ua
+2, debian.map.fastlydns.net
 2, debitos-sp-2025.online
 2, debt-freedao.live
 2, debtsex.com
@@ -14247,7 +14264,9 @@ name = RuBlocked
 2, discord1.ru
 2, discordactivities.com
 2, discordapp.com
+2, discordapp.io
 2, discordapp.net
+2, discordapp.org
 2, discordcdn.com
 2, discordleaks.unicornriot.ninja
 2, discordmerch.com
@@ -15100,6 +15119,7 @@ name = RuBlocked
 2, download.good-game-network.com
 2, download.good-game-service.com
 2, download.manjaro.org
+2, download.qt.io
 2, download.screamingfrog.co.uk
 2, download.torrent-games.su
 2, downloadbro.fun
@@ -15559,6 +15579,7 @@ name = RuBlocked
 2, dtv24.biz
 2, du.ashoo.blue
 2, du174.ru
+2, dual-a-0001.a-msedge.net
 2, dualassetsltd.com
 2, dualuniwealh.com
 2, dubai24.biz
@@ -15929,7 +15950,6 @@ name = RuBlocked
 2, easyhotpics.com
 2, easyledgers.org
 2, easylightvpn.info
-2, easylist-downloads.adblockplus.org
 2, easylivingseniors.com
 2, easymining.io
 2, easyporn.xxx
@@ -16570,7 +16590,6 @@ name = RuBlocked
 2, elelab.ru
 2, element8.ru
 2, elementary-digital.ru
-2, elements.envato.com
 2, elements5.club
 2, elemis-russia.ru
 2, elen-s.ru
@@ -16924,6 +16943,7 @@ name = RuBlocked
 2, entry1.sextalk.club
 2, envariax-app.com
 2, envariaxplatform.com
+2, envato.com
 2, envisionelitemarket.com
 2, envisionhedge.com
 2, enwww.ifuqyou.com
@@ -16959,6 +16979,7 @@ name = RuBlocked
 2, epdf.pub
 2, epdf.tips
 2, ependraxa-engine.com
+2, epg.one
 2, ephotos.top
 2, epi-als.ru
 2, epicartifacts.com
@@ -17427,6 +17448,7 @@ name = RuBlocked
 2, etsy.com
 2, etudenn.ru
 2, eu-dpo.ru
+2, eu-iot-prod.aws.tcljd.com
 2, eu-objective.online
 2, eu-studyweeks.ru
 2, eu1.topsmarteuruich.cfd
@@ -18387,6 +18409,7 @@ name = RuBlocked
 2, fbno.su
 2, fbrtat.ru
 2, fbs2best.at
+2, fbsbx.com
 2, fbstream.tv
 2, fbsweb.com
 2, fbtrast.ru
@@ -19217,6 +19240,7 @@ name = RuBlocked
 2, flashgames.cx
 2, flashhubs.shop
 2, flashobmen.com
+2, flashscore.com
 2, flashtaville.com
 2, flashwm.ru
 2, flat4restoration.com
@@ -20155,6 +20179,7 @@ name = RuBlocked
 2, freebookru.ru
 2, freeburyatia.org
 2, freecity.lv
+2, freecodecamp.org
 2, freecomics.xxx
 2, freecompany.kz
 2, freecoolporn.com
@@ -21545,6 +21570,7 @@ name = RuBlocked
 2, geekgu.ru
 2, geekipedia.ru
 2, geekster.ru
+2, geekyfuroshiki.com
 2, geely-avtostyl-severnaya.ru
 2, geely-noginsk.ru
 2, geely-novgorod.ru
@@ -23539,6 +23565,7 @@ name = RuBlocked
 2, gukostor.ru
 2, gulag.cz
 2, gulagu-net.ignorelist.com
+2, gulagu.net
 2, guljaj.com
 2, guljan.org
 2, gull-bitlinje.net
@@ -23848,6 +23875,7 @@ name = RuBlocked
 2, happych.ru
 2, happycoin.club
 2, happycoins.co
+2, happycolorapp.com
 2, happyforest.store
 2, happyfranch.ru
 2, happyhentai.net
@@ -24018,6 +24046,7 @@ name = RuBlocked
 2, hd.tvfilms.club
 2, hd.video-box.mom
 2, hd.xmovix.net
+2, hd.zetfix.online
 2, hd.zorox.sex
 2, hd24x7.com
 2, hdbaza.com
@@ -24097,6 +24126,7 @@ name = RuBlocked
 2, hdreska.cam
 2, hdrez.net
 2, hdrezka.ag
+2, hdrezka.fm
 2, hdrolik.net
 2, hdrusporno.com
 2, hdsaga.online
@@ -24204,6 +24234,7 @@ name = RuBlocked
 2, helenmartin.ru
 2, helga-sach.com
 2, heli-nord.ru
+2, helioadditive.com
 2, heliosequityltd.org
 2, hellaanime.ru
 2, hellcase.com
@@ -24887,6 +24918,7 @@ name = RuBlocked
 2, holmschool.ru
 2, holod-delo.ru
 2, holod.click
+2, holod.global.ssl.fastly.net
 2, holod.help
 2, holod.media
 2, holod.simplecast.com
@@ -24954,6 +24986,7 @@ name = RuBlocked
 2, honeymoonbroadway.com
 2, honeypot.game
 2, honeytrans.com
+2, honeywell.com
 2, hongzhuangmr.com
 2, honkfish.com
 2, honorstockmarket.com
@@ -25620,6 +25653,7 @@ name = RuBlocked
 2, i-vin.info
 2, i-want.broker
 2, i-watch.site
+2, i.4pda.ws
 2, i.angara.day
 2, i.ashoo.nl
 2, i.bimbolive.com
@@ -27090,6 +27124,7 @@ name = RuBlocked
 2, it-palitra.ru
 2, it-servis45.ru
 2, it-sns.ru
+2, it-tools.tech
 2, it-webmaster.kz
 2, it.aappspot.com
 2, it.casguf.ru
@@ -28367,6 +28402,7 @@ name = RuBlocked
 2, kaskad-idpa.ru
 2, kaskad-nnov.ru
 2, kasparov.org
+2, kasparov.ru
 2, kasparovru.com
 2, kasper24x7.vip
 2, kaspeuro2018.ru
@@ -28624,6 +28660,7 @@ name = RuBlocked
 2, kemono.cr
 2, kemono.im
 2, kemono.party
+2, kemono.su
 2, kenenti.com
 2, kengashqipe.com
 2, kengucity.ru
@@ -28924,10 +28961,14 @@ name = RuBlocked
 2, kinkyhookup.com
 2, kinkyporno.biz
 2, kino.pub
+2, kinobase.org
 2, kinoger.co
+2, kinogo.ec
 2, kinogoo.cc
+2, kinokopilka.pro
 2, kinokrad.co
 2, kinokz.net
+2, kinovod.net
 2, kinozal.me
 2, kinozal.tv
 2, kintop.ucoz.ru
@@ -32172,8 +32213,10 @@ name = RuBlocked
 2, lossless71.ru
 2, lost-quests.ru
 2, lost-series.ru
+2, lostfilm.run
 2, lostfilm.today
 2, lostfilm.tv
+2, lostfilm.win
 2, lostlife.me
 2, lostroom.me
 2, lostseries.ru
@@ -34302,6 +34345,7 @@ name = RuBlocked
 2, mdz-rus.github.io
 2, mdz.vercel.app
 2, mdz0.com
+2, mdza.io
 2, me-klinika.ru
 2, me-qr.com
 2, me.ashoo.land
@@ -34478,6 +34522,7 @@ name = RuBlocked
 2, mediaua.com.ua
 2, mediavektor.org
 2, mediazona.ca
+2, mediazona.online
 2, mediazonaby.com
 2, medideal.ru
 2, medina-a.ru
@@ -34893,6 +34938,7 @@ name = RuBlocked
 2, melon.jnutss.com
 2, meloncams.com
 2, melonechallenge.com
+2, melord.net
 2, melp.dp.ua
 2, meltschchishool.ru
 2, melyngo.com
@@ -38135,6 +38181,7 @@ name = RuBlocked
 2, napetv.com
 2, napromzone.ru
 2, napryamok.org
+2, naps2.com
 2, napublic.com
 2, nara-beauty.ru
 2, narci24.biz
@@ -38238,6 +38285,7 @@ name = RuBlocked
 2, nastygayporn.cc
 2, nastylandd.top
 2, nastyvideotube.com
+2, nasvsehtoshnit.ru
 2, nasyanya.ru
 2, naszamuza.pl
 2, nat-in.ru
@@ -38577,6 +38625,7 @@ name = RuBlocked
 2, net.24videos.org
 2, net2kid.com
 2, neta-global.com
+2, netapp.com
 2, netbel.contactoffice.com
 2, netcode.ru
 2, netcotrading.com
@@ -38946,6 +38995,7 @@ name = RuBlocked
 2, newstbilisi.info
 2, newstream.xyz
 2, newstube.az
+2, newstudio.tv
 2, newsua.biz
 2, newsupermariobrosu.com
 2, newsvideo.su
@@ -39760,6 +39810,7 @@ name = RuBlocked
 2, nsdentalsolution.com
 2, nselpasino.ru
 2, nsergi16.ru
+2, nsf.gov
 2, nsfw.page
 2, nsfw.sex
 2, nsfw.xxx
@@ -40023,6 +40074,7 @@ name = RuBlocked
 2, nx.ashoo.bid
 2, nx.ashoo.cfd
 2, nxmed.ru
+2, nxp.com
 2, nxpip.com
 2, nxt-comics.net
 2, nyaa.si
@@ -41132,6 +41184,7 @@ name = RuBlocked
 2, openpsp.ru
 2, openrainbow.app
 2, openrooting.com
+2, openrouter.ai
 2, openrussia.org
 2, opensanctions.org
 2, opensklad.club
@@ -41287,6 +41340,7 @@ name = RuBlocked
 2, orbi11ta.com
 2, orbiita.biz
 2, orbiss.fun
+2, orbit-games.com
 2, orbiterge.com
 2, orbitexedge-solution.com
 2, orbitfinacehub.com
@@ -41911,6 +41965,7 @@ name = RuBlocked
 2, paperhope.org
 2, papernews.online
 2, paperpaper.io
+2, paperpaper.ru
 2, paperpaper.site
 2, paperpaper.uno
 2, paperpaperpaper.site
@@ -41956,6 +42011,7 @@ name = RuBlocked
 2, paraklit.org
 2, paralay.ru
 2, paralleleconomy.com
+2, parallels.com
 2, parasited.com
 2, paraskeva-hram.kz
 2, paraskewa.ru
@@ -42338,6 +42394,7 @@ name = RuBlocked
 2, peopleoftawhid.org
 2, peopleofthefire.com
 2, pepperhumor.com
+2, pepperl-fuchs.com
 2, pepperlive.info
 2, peppermintinhaler.com
 2, peptid-all-about.ru
@@ -42579,6 +42636,7 @@ name = RuBlocked
 2, phoenix.eog.bz
 2, phoenix24.biz
 2, phoenix48.biz
+2, phoenixcontact.com
 2, phoenixfinanceportfolio.com
 2, phoenixtears.ca
 2, phoenixwpqi372878.bloggadores.com
@@ -42597,6 +42655,7 @@ name = RuBlocked
 2, photoloading.com
 2, photomanual.ru
 2, photonsyncai-engine.com
+2, photopea.com
 2, photoprokursy.ru
 2, photos-de-femmes-mures.com
 2, photos.shutterfly.com
@@ -42956,6 +43015,7 @@ name = RuBlocked
 2, pl.sotsg.ru
 2, pl4y.ru
 2, pl79rnd.ru
+2, plab.site
 2, placecafe.ru
 2, placefound.ru
 2, placenote.info
@@ -47441,6 +47501,7 @@ name = RuBlocked
 2, redirectgames.info
 2, redirectpartlink.com
 2, redis.com
+2, redis.io
 2, redisocial.com
 2, redist.ru
 2, redken-store.ru
@@ -50195,6 +50256,7 @@ name = RuBlocked
 2, rutracker.me
 2, rutracker.net
 2, rutracker.org
+2, rutracker.ru
 2, rutracker.us
 2, rutracker.wiki
 2, rutracker2.org
@@ -50463,6 +50525,7 @@ name = RuBlocked
 2, s29.skladchikone.one
 2, s29.slivof.com
 2, s2manga.com
+2, s3-1.amazonaws.com
 2, s3-sa-east-1.amazonaws.com
 2, s3.alcochilspb.ru
 2, s3.elite-alko.ru
@@ -50941,6 +51004,7 @@ name = RuBlocked
 2, save4k.top
 2, savechildrenfromputinism.org
 2, saveclip.ru
+2, saveeditonline.com
 2, savefuture.ltd
 2, savehentai.info
 2, savelife.in.ua
@@ -52806,6 +52870,7 @@ name = RuBlocked
 2, sideralsaudeseguros.com.br
 2, sidorenkolab.ru
 2, sieg-krefex-solution.com
+2, siemens-home.bsh-group.com
 2, siestahome.ru
 2, siffarussuk.com
 2, sig-freud.ru
@@ -53684,6 +53749,7 @@ name = RuBlocked
 2, snap.com
 2, snapchat.com
 2, snapkit.com
+2, snapmagic.com
 2, snappygoat.com
 2, snaptube.su
 2, snd24.cat
@@ -53744,6 +53810,7 @@ name = RuBlocked
 2, sober-way-of-life.org.ua
 2, sobes.press
 2, sobesednik.com
+2, sobesednik.ru
 2, sobinka-city.ru
 2, sobitie.com.ua
 2, sobo-hd.do.am
@@ -54714,7 +54781,6 @@ name = RuBlocked
 2, st.ashoo.wtf
 2, st.fdel.moe
 2, st.indatab.org
-2, st.kinovod.net
 2, st.kushseed.net
 2, st.mirhentai.com
 2, st42.ru
@@ -55011,6 +55077,7 @@ name = RuBlocked
 2, stasy.net
 2, stat.hentaicomics.me
 2, stat.sexcomics.one
+2, static-ss.xvideos-cdn.com
 2, static.bitcheese.net
 2, static.f-list.net
 2, static.rutracker.cc
@@ -55973,6 +56040,7 @@ name = RuBlocked
 2, sybt.ru
 2, sychugov.com
 2, sydamia0.ru
+2, sydney.bing.com
 2, syg.ma
 2, syjzt.com
 2, syka-0.top
@@ -61329,6 +61397,7 @@ name = RuBlocked
 2, vedmak.info
 2, vedmakfans.ru
 2, vedtico.com
+2, veeam.com
 2, veedeeo.ru
 2, veepn.com
 2, veepn.homes
@@ -62224,6 +62293,7 @@ name = RuBlocked
 2, vn.noxinfluencer.com
 2, vn2.xvideos69.xxx
 2, vnclip.net
+2, vndb.org
 2, vnedrenie-erp.ru
 2, vnema.ru
 2, vneshmarket.ru
@@ -62988,6 +63058,7 @@ name = RuBlocked
 2, vymaps.com
 2, vynosgainexsolution.com
 2, vyos.io
+2, vyos.net
 2, vypiska-egrul.ru
 2, vyrensolis.net
 2, vyro-echange.com
@@ -63748,6 +63819,7 @@ name = RuBlocked
 2, wimdi.online
 2, wimdi.ru
 2, windguru.cz
+2, windsurf.com
 2, wiqobygpq.com
 2, wired-warex-tech.com
 2, wireguard.pro
@@ -67298,6 +67370,7 @@ name = RuBlocked
 2, www.looti.net
 2, www.loquax.co.uk
 2, www.lorik422.ru
+2, www.lostfilmtv5.site
 2, www.loteriacastillo.com
 2, www.loteriacervantes.com
 2, www.loteriaelnegrito.com
@@ -67650,6 +67723,7 @@ name = RuBlocked
 2, www.moscowtimes.digital
 2, www.moscowtimes.info
 2, www.moscowtimes.ink
+2, www.moscowtimes.ru
 2, www.moscowtimes.today
 2, www.moscowtimes.top
 2, www.moscowtimes.world
@@ -69238,7 +69312,6 @@ name = RuBlocked
 2, www.supersliv.biz
 2, www.superxxxpictures.com
 2, www.superzooi.com
-2, www.support.xerox.com
 2, www.sur56gyt.ru
 2, www.surma-ua.info
 2, www.surstromming.com
@@ -70694,6 +70767,7 @@ name = RuBlocked
 2, xenovacap.net
 2, xenovixpeak5ai-soft.com
 2, xerophex-lunark-68.com
+2, xerox.com
 2, xes.pl
 2, xesporn.com
 2, xetrd.com
@@ -71726,6 +71800,7 @@ name = RuBlocked
 2, ye.ua
 2, yeaxxx.com
 2, yeefoo.com
+2, yeggi.com
 2, yegod.tech
 2, yeleonfund.com
 2, yelia.site
@@ -72417,6 +72492,7 @@ name = RuBlocked
 2, zest-line.ru
 2, zestradar.com
 2, zestvests.com
+2, zetflix.online
 2, zeus-hades-gods-of-war.ru
 2, zeus-vs-hadese.com
 2, zeuslightning.top
@@ -72505,6 +72581,8 @@ name = RuBlocked
 2, zilarena.ru
 2, zim-s.ru
 2, zimaleto-sport.ru
+2, zimbra.com
+2, zimbra.org
 2, ziminfoundation.org
 2, zimorodok-tv.com
 2, zimorodok.fans
