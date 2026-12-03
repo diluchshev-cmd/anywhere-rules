@@ -1,7 +1,7 @@
 # NAME: RuBlocked
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: Popular blocked Russian domains (antifilter-community + re:filter)
-# RULES: 72945
+# RULES: 72946
 # SOURCE: https://raw.githubusercontent.com/runetfreedom/russia-blocked-geosite/release/ru-blocked.txt
 
 name = RuBlocked
@@ -1800,6 +1800,7 @@ name = RuBlocked
 2, 63bitz.ru
 2, 63gruz.ru
 2, 63samara-kuhni.ru
+2, 64.media.tumblr.com
 2, 641.buzz
 2, 643-4300.ru
 2, 64dshi.online
